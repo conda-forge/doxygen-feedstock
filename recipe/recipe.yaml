@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: doxygen
-  version: "1.18.0"
+  version: "1_19_0"
 
 package:
   name: ${{ name|lower }}
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://github.com/${{ name }}/${{ name }}/archive/Release_${{ version | replace(".", "_") }}.tar.gz
-  sha256: b32a3def78b0b75a2fd74ee6a63fb4a79cb6273fe31a570362e4e1871fa446da
+  sha256: ee96512bf40caac55e7e98f68caa836d4a8b60fd91734287b2f6d12b4daf00a8
   patches:
     - fix_osx.diff
 
