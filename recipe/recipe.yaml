@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: doxygen
-  version: "1_19_0"
+  version: "1.19.0"
 
 package:
   name: ${{ name|lower }}
