@@ -13,6 +13,7 @@ source:
   sha256: ee96512bf40caac55e7e98f68caa836d4a8b60fd91734287b2f6d12b4daf00a8
   patches:
     - fix_osx.diff
+    - fmt_cstdlib.patch
 
 build:
   number: 0
